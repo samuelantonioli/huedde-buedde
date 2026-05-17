@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+if (window.matchMedia && window.matchMedia('(max-device-width: 390px)').matches) {
+	viewport = document.querySelector('meta[name=viewport]');
+	if (viewport) viewport.setAttribute('content', 'width=390');
+}
+</script>
+<title>Online Tone Generator - generate pure tones of any frequency</title>
+<link href="./Online Tone Generator - generate pure tones of any frequency_files/css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="./Online Tone Generator - generate pure tones of any frequency_files/jquery-ui.css">
+<script src="./Online Tone Generator - generate pure tones of any frequency_files/jquery.min.js"></script>
+<script src="./Online Tone Generator - generate pure tones of any frequency_files/jquery-ui.min.js"></script>
+<link rel="stylesheet" href="./Online Tone Generator - generate pure tones of any frequency_files/tone-generator.mini.css">
+<link rel="shortcut icon" href="https://www.szynalski.com/tone-generator/tone-generator-favicon.png">
+<link rel="apple-touch-icon" href="https://www.szynalski.com/tone-generator/tone-generator-apple.png" sizes="180x180">
+<script src="./Online Tone Generator - generate pure tones of any frequency_files/frequency-generator.mini.js"></script>
+
+<script>
+if (getCookie("ab-otgbanad") !== "y") { //user removed ads (does not include adblock)
+	window.AD_PLACEMENT = 2;
+	window.AD_FREE = false;
+	document.write('<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"><\/script>');
+} else window.AD_FREE = true;
+</script><script async="" src="./Online Tone Generator - generate pure tones of any frequency_files/f.txt"></script>
+<script async="" src="./Online Tone Generator - generate pure tones of any frequency_files/js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1DSZFLKR1X', { cookie_domain: 'www.szynalski.com', cookie_path: '/tone-generator' });
+/*!
+     * jQuery UI Touch Punch 0.2.3
+     * Copyright 2011–2014, Dave Furfero
+     * Dual licensed under the MIT or GPL Version 2 licenses.
+     */
+    !function(a){function f(a,b){if(!(a.originalEvent.touches.length>1)){a.preventDefault();var c=a.originalEvent.changedTouches[0],d=document.createEvent("MouseEvents");d.initMouseEvent(b,!0,!0,window,1,c.screenX,c.screenY,c.clientX,c.clientY,!1,!1,!1,!1,0,null),a.target.dispatchEvent(d)}}if(a.support.touch="ontouchend"in document,a.support.touch){var e,b=a.ui.mouse.prototype,c=b._mouseInit,d=b._mouseDestroy;b._touchStart=function(a){var b=this;!e&&b._mouseCapture(a.originalEvent.changedTouches[0])&&(e=!0,b._touchMoved=!1,f(a,"mouseover"),f(a,"mousemove"),f(a,"mousedown"))},b._touchMove=function(a){e&&(this._touchMoved=!0,f(a,"mousemove"))},b._touchEnd=function(a){e&&(f(a,"mouseup"),f(a,"mouseout"),this._touchMoved||f(a,"click"),e=!1)},b._mouseInit=function(){var b=this;b.element.bind({touchstart:a.proxy(b,"_touchStart"),touchmove:a.proxy(b,"_touchMove"),touchend:a.proxy(b,"_touchEnd")}),c.call(b)},b._mouseDestroy=function(){var b=this;b.element.unbind({touchstart:a.proxy(b,"_touchStart"),touchmove:a.proxy(b,"_touchMove"),touchend:a.proxy(b,"_touchEnd")}),d.call(b)}}}(jQuery);
+</script>
+</head>
+<body>
+<script>writeCookieMessage("privacy.htm");</script><div id="cookie-message">This site uses cookies. By using it, you agree to this. <a href="https://www.szynalski.com/tone-generator/privacy.htm">Learn more</a> <a href="javascript:void(0)" onclick="onCookieConsent()">Got it</a></div>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+<symbol id="svg-Lspeaker-icon" viewBox="0 0 40 38">	
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-84.748 -76.596)"><g transform="matrix(-.28222 0 0 .28222 848.8 -82.759)" fill="inherit"><path d="m2645.1 696.21v-131.56l-32.764 33.843h-41.068l0.028 63.916 41.054-0.0201z" fill-rule="evenodd"></path><path transform="matrix(.9375 0 0 .9375 -5.8967 -8.2345)" d="m2852 645.99-9.1192 8.916c6.4339 6.5121 10.396 15.473 10.396 25.402 0 10.415-4.3627 19.759-11.361 26.334l9.125 8.9199c9.276-8.9155 15.072-21.426 15.072-35.254 0-13.348-5.3964-25.473-14.113-34.318z" fill-rule="evenodd"></path><path transform="matrix(.9375 0 0 .9375 -5.8967 -8.2345)" d="m2872 626.46-9.1211 8.916c11.358 11.549 18.361 27.396 18.361 44.926 0 18.014-7.3974 34.248-19.314 45.869l9.127 8.9199c14.198-13.957 23.023-33.36 23.023-54.789 0-20.947-8.4354-39.96-22.076-53.842z" color="#000000" color-rendering="auto" dominant-baseline="auto" image-rendering="auto" shape-rendering="auto" solid-color="#000000"></path></g></g></svg>
+</symbol>
+<symbol id="svg-Rspeaker-icon" viewBox="0 0 40 38">
+	<use xlink:href="#svg-Lspeaker-icon" width="40" transform="translate(40 0) scale(-1,1)"></use>
+</symbol>
+<symbol id="svg-balance-icon" viewBox="0 0 92 38">
+	<use xlink:href="#svg-Lspeaker-icon" width="40"></use>
+	<use xlink:href="#svg-Rspeaker-icon" width="40" transform="translate(48 0)"></use>
+</symbol>
+</svg>
+
+<div id="wrapper">
+<h1>Online Tone Generator</h1>
+
+<div id="generator-ui">
+
+<button class="button" id="play-button" title="Play/Stop [Space]" tabindex="10">Stop</button>
+<span id="play-indicator" class="playing sine"></span>
+
+<a class="support-link" href="https://www.szynalski.com/tone-generator/#support">Support this site »</a>
+
+<div id="slider" style="margin: 40px 0px 18px 0px" class="ui-slider ui-slider-horizontal ui-widget ui-widget-content ui-corner-all"><div class="ui-slider-range ui-widget-header ui-corner-all ui-slider-range-min" style="width: 4.25993%;"></div><span class="ui-slider-handle ui-state-default ui-corner-all" tabindex="20" role="slider" aria-valuenow="8" style="left: 4.25993%;"></span></div>
+<div class="controls">
+    <span class="control-group">
+        <label id="volume-slider-label"></label>
+        <span id="volume-slider" class="ui-slider ui-slider-horizontal ui-widget ui-widget-content ui-corner-all"><div class="ui-slider-range ui-widget-header ui-corner-all ui-slider-range-min" style="width: 50%;"></div><span class="ui-slider-handle ui-state-default ui-corner-all" tabindex="30" style="left: 50%;"></span></span>
+        <span id="volume-readout" style="margin-right: 20px">50%</span>
+		<button id="balance-control" title="balance" tabindex="40"><svg viewBox="0 0 92 38"><use id="balance-control-L-speaker-icon" xlink:href="#svg-Lspeaker-icon" width="40" style="opacity: 1;"></use><use id="balance-control-R-speaker-icon" xlink:href="#svg-Rspeaker-icon" width="40" transform="translate(48 0)" style="opacity: 1;"></use></svg></button>
+        <span class="separator" style="margin-right: 55px"></span>
+    </span>
+    <span class="control-group">
+        <button class="small-button" id="octave-down-button" title="− 1 octave (frequency ÷ 2)" style="margin-right: 10px" tabindex="60">×½</button>
+        <button class="freq-button" id="freq-down-button" title="– 1 Hz [Shift+←]" tabindex="70"></button>
+        <span id="freq-readout" tabindex="80" class=""><small></small>8<small> Hz</small></span>
+        <button class="freq-button" id="freq-up-button" title="+ 1 Hz [Shift+→]" tabindex="90"></button>
+        <button class="small-button" id="octave-up-button" title="+ 1 octave (frequency × 2)" style="margin-left: 10px;" tabindex="100">×2</button>
+		<span class="separator"></span>
+    </span>
+	<span class="control-group">
+        <label id="note-selector-label"></label>
+		<button name="note-selector" id="note-selector" title="note selector" style="width: 110px;" tabindex="110" class="window-shown">below A0</button>
+	</span>
+	<span class="control-group" style="margin-right: 0px">
+		<button name="wave-selector" id="wave-selector" title="wave type selector" style="width: 31.5px; margin-right: 20px; padding-left: 5px;" tabindex="300"><span class="image-sine"></span></button>
+		<button name="get-link" id="get-link" tabindex="310">Copy link</button>
+	</span>	
+</div>
+
+</div>
+
+<div id="otgbanad-2" class="banad" style="display: block;">
+<div class="ad-banner-blocker"></div>
+<div class="ad-banner-remove-msg">
+<i>Poof!</i> You won’t see this ad (either now or on your subsequent visits). Please consider
+<a href="https://www.szynalski.com/tone-generator/#support">supporting the generator directly</a>. <i>Thanks!</i>
+</div>
+<div class="ad-banner-adblock-msg">
+<i>Hmmm...</i> An ad should be here, but it didn’t load. Please consider
+<a href="https://www.szynalski.com/tone-generator/#support">supporting this site directly</a>. <i>Thanks!</i>
+</div>
+<ins style="display:block" data-ad-client="ca-pub-9138061171980132" data-ad-slot="9335466564" data-ad-format="horizontal" class="adsbygoogle example" data-adsbygoogle-status="done"><iframe id="aswift_0" style="height: 1px !important; max-height: 1px !important; max-width: 1px !important; width: 1px !important;" src="./Online Tone Generator - generate pure tones of any frequency_files/saved_resource.html"><iframe id="google_ads_frame0" src="./Online Tone Generator - generate pure tones of any frequency_files/saved_resource(1).html"></iframe></iframe><div class="ad-banner-blocker" style="visibility: visible;"></div></ins> <!--must be horizontal, else adsense will sometimes load a huge squarish unit on desktop-->
+<div class="ad-remove-ui">
+<a class="ad-remove-link" href="javascript:;" onclick="adUnits.getUnit(&#39;otgbanad-2&#39;).remove(90)"><span class="ui-link-icon">⌧</span> <span class="ui-link-label">Remove ad and don’t show it again</span></a>
+</div>
+</div>
+<script>
+var container = document.getElementById("otgbanad-2");
+if (AD_FREE || AD_PLACEMENT != 2) {
+	//container.style.height = "auto";
+	//container.querySelector(".ad-remove-ui").style.display = "none";
+} else {
+	container.style.display = "block";
+	var ins = container.querySelector("ins");
+	ins.className = "adsbygoogle example";
+	adUnits.add("otgbanad-2");
+	(adsbygoogle = window.adsbygoogle || []).push({});
+}
+</script>
+
+<div class="warning">
+<strong>You can damage your hearing or your speakers if you play tones at extreme volumes.</strong>
+People can’t hear sounds &lt; 20 Hz and &gt; 10,000 Hz very well. If you turn up the volume on your device to compensate,
+you could expose yourself to harmful sound levels and your speakers to harmful currents.
+To be safe, note the volume level that allows you to listen to a 1,000 Hz tone without discomfort and do not stray too far
+above this level, even if you can’t hear much – especially in the high range, where your hearing is the most fragile.
+</div>
+
+<h2>Instructions</h2>
+<p>
+To play a constant tone, click <span class="button-name">Play</span> or press <kbd>Space</kbd>.
+</p><p>
+To change the frequency, drag the slider or press <kbd>←</kbd> <kbd>→</kbd> (arrow keys).
+To adjust the frequency by 1 Hz, use the
+<span class="image-freq-down"></span> <span class="image-freq-up"></span>
+buttons or press <kbd>Shift + ←</kbd> and <kbd>Shift + →</kbd>.
+To adjust the frequency by 0.01 Hz, press <kbd>Ctrl + ←</kbd> and <kbd>Ctrl + →</kbd>;
+to adjust it by 0.001 Hz, press <kbd>Ctrl + Shift + ←</kbd> and <kbd>Ctrl + Shift+ →</kbd>
+To halve/double the frequency (go down/up one octave), click
+<span class="button-name">×½</span> and <span class="button-name">×2</span>.
+</p><p>
+To change the wave type from a sine wave (pure tone) to a square/triangle/sawtooth wave, click the
+<span class="button-name"><span class="image-sine"></span></span>
+button.
+</p><p>
+You can mix tones by opening the Online Tone Generator
+in several browser tabs.
+</p>
+
+<h2>What can I use this tone generator for?</h2>
+<p>
+Tuning instruments, science experiments (<i>what’s the resonant frequency of this wineglass?</i>), testing audio equipment
+(<i>how low does my subwoofer go?</i>), testing your hearing (<i>what’s the highest frequency you can hear? are there frequencies
+you can hear in only one ear?</i>).
+</p><p>
+<b>Tinnitus frequency matching.</b>
+If you have pure-tone <a href="https://blog.szynalski.com/2010/12/24/tinnitus-tips/">tinnitus</a>, this online frequency generator can help you determine its frequency.
+Knowing your tinnitus frequency can enable you to better target masking sounds and 
+<a href="https://plasticity.szynalski.com/">frequency discrimination training</a>.
+When you find a frequency that seems to match your tinnitus, make sure you check frequencies
+one octave higher (frequency × 2) and one octave lower (frequency × ½), as it is easy to confuse
+tones that are one octave apart.
+</p><p>
+<b>Alzheimer’s disease.</b>
+Some scientists from MIT are seriously investigating the possibility that <a href="https://www.szynalski.com/tone-generator/#40" onclick="setTonePropertiesFromHash(&#39;40,v1,b0,sine&#39;)">40 Hz tones</a>
+may reverse some of the molecular changes in the brains of Alzheimer’s patients.
+Initial studies on transgenic mice showed promising results, but (as is often the case) early-stage human trials paint
+a much murkier picture. Further studies are underway. Here’s a
+<a href="https://blog.szynalski.com/2018/03/40-hz-tone-alzheimers/">summary of the research so far</a> and a report from a user who
+tried 40 Hz therapy on his wife.
+(<i>Note that this tone generator is not a medical device – I don’t guarantee anything!</i>)
+</p>
+
+<h2>Comments</h2>
+<p>
+You can leave comments <a href="https://blog.szynalski.com/2012/08/29/online-tone-generator/">here</a>.
+</p>
+
+<h2 id="support">Support this site</h2>
+<p>
+If you use the Online Tone Generator and find it helpful, please support it with a little bit of money.
+Here’s the deal:
+My goal is to keep maintaining this site to make sure it stays compatible with
+current browser versions. Unfortunately, this takes a non-trivial amount of time (for example, figuring
+out an obscure browser bug can take many hours of work), which is a problem because
+I have to make a living. Donations from awesome, good-looking users like you buy me time to keep things running.
+</p><p>
+So if you think this tone generator is worth it, please support it with some money to help keep it online.
+The amount is entirely up to you – I only ask for what <em>you</em> consider fair price for the value you’re getting.
+<em>Thanks!</em>
+</p>
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" class="support">
+<input type="hidden" name="cmd" value="_donations">
+<input type="hidden" name="business" value="4S47JETKM9C72">
+<input type="hidden" name="lc" value="US">
+<input type="hidden" name="item_name" value="Online Tone Generator">
+<input type="hidden" name="item_number" value="Online Tone Generator Support">
+<input type="hidden" name="no_shipping" value="1">
+<input type="hidden" name="enable_recurring_donations" value="2">
+<input type="hidden" name="currency_code" value="USD"> 
+<div style="display: inline-block">
+	<button class="donate" type="submit" name="submit">Support this site now »</button>
+	<div class="donate-tip">PayPal / credit card</div>
+</div>
+</form>
+
+<div id="footer">
+Created by <a href="https://blog.szynalski.com/about/">Tomasz P. Szynalski</a>
+<span class="sep" style="margin: 0 3px; color: #ddd">|</span>
+<a href="https://blog.szynalski.com/2012/08/29/online-tone-generator/">Comments</a>
+<span class="sep" style="margin: 0 3px; color: #ddd">|</span>
+<a href="https://www.szynalski.com/tone-generator/privacy.htm">Privacy policy</a>
+</div>
+
+</div>
+
+<div id="note-selector-panel" style="position: fixed; transition: opacity 0.1s linear;"><button class="close-button">×</button><table><tr><td></td><td class="halftone"></td><td></td><td class="halftone"></td><td></td><td></td><td class="halftone"></td><td></td><td class="halftone"></td><td><button value="1" title="A0 Dbl Pedal A (~28 Hz)">A0<small>~28</small></button></td><td class="halftone"><button value="2" title="A♯0 / B♭0 (~29 Hz)">A♯0<small>~29</small></button></td><td><button value="3" title="B0 (~31 Hz)">B0<small>~31</small></button></td></tr><tr><td><button value="4" title="C1 Pedal C (~33 Hz)">C1<small>~33</small></button></td><td class="halftone"><button value="5" title="C♯1 / D♭1 (~35 Hz)">C♯1<small>~35</small></button></td><td><button value="6" title="D1 (~37 Hz)">D1<small>~37</small></button></td><td class="halftone"><button value="7" title="D♯1 / E♭1 (~39 Hz)">D♯1<small>~39</small></button></td><td><button value="8" title="E1 (~41 Hz)">E1<small>~41</small></button></td><td><button value="9" title="F1 (~44 Hz)">F1<small>~44</small></button></td><td class="halftone"><button value="10" title="F♯1 / G♭1 (~46 Hz)">F♯1<small>~46</small></button></td><td><button value="11" title="G1 (~49 Hz)">G1<small>~49</small></button></td><td class="halftone"><button value="12" title="G♯1 / A♭1 (~52 Hz)">G♯1<small>~52</small></button></td><td><button value="13" title="A1 (55 Hz)" class="">A1<small>55</small></button></td><td class="halftone"><button value="14" title="A♯1 / B♭1 (~58 Hz)">A♯1<small>~58</small></button></td><td><button value="15" title="B1 (~62 Hz)">B1<small>~62</small></button></td></tr><tr><td><button value="16" title="C2 Deep C (~65 Hz)">C2<small>~65</small></button></td><td class="halftone"><button value="17" title="C♯2 / D♭2 (~69 Hz)">C♯2<small>~69</small></button></td><td><button value="18" title="D2 (~73 Hz)">D2<small>~73</small></button></td><td class="halftone"><button value="19" title="D♯2 / E♭2 (~78 Hz)" class="">D♯2<small>~78</small></button></td><td><button value="20" title="E2 (~82 Hz)">E2<small>~82</small></button></td><td><button value="21" title="F2 (~87 Hz)">F2<small>~87</small></button></td><td class="halftone"><button value="22" title="F♯2 / G♭2 (~92 Hz)">F♯2<small>~92</small></button></td><td><button value="23" title="G2 (~98 Hz)" class="">G2<small>~98</small></button></td><td class="halftone"><button value="24" title="G♯2 / A♭2 (~104 Hz)">G♯2<small>~104</small></button></td><td><button value="25" title="A2 (110 Hz)" class="">A2<small>110</small></button></td><td class="halftone"><button value="26" title="A♯2 / B♭2 (~117 Hz)">A♯2<small>~117</small></button></td><td><button value="27" title="B2 (~123 Hz)">B2<small>~123</small></button></td></tr><tr><td><button value="28" title="C3 Tenor C (~131 Hz)">C3<small>~131</small></button></td><td class="halftone"><button value="29" title="C♯3 / D♭3 (~139 Hz)">C♯3<small>~139</small></button></td><td><button value="30" title="D3 (~147 Hz)">D3<small>~147</small></button></td><td class="halftone"><button value="31" title="D♯3 / E♭3 (~156 Hz)">D♯3<small>~156</small></button></td><td><button value="32" title="E3 (~165 Hz)" class="">E3<small>~165</small></button></td><td><button value="33" title="F3 (~175 Hz)">F3<small>~175</small></button></td><td class="halftone"><button value="34" title="F♯3 / G♭3 (~185 Hz)">F♯3<small>~185</small></button></td><td><button value="35" title="G3 (~196 Hz)">G3<small>~196</small></button></td><td class="halftone"><button value="36" title="G♯3 / A♭3 (~208 Hz)">G♯3<small>~208</small></button></td><td><button value="37" title="A3 (220 Hz)">A3<small>220</small></button></td><td class="halftone"><button value="38" title="A♯3 / B♭3 (~233 Hz)">A♯3<small>~233</small></button></td><td><button value="39" title="B3 (~247 Hz)">B3<small>~247</small></button></td></tr><tr><td><button value="40" title="C4 Middle C (~262 Hz)">C4<small>~262</small></button></td><td class="halftone"><button value="41" title="C♯4 / D♭4 (~277 Hz)">C♯4<small>~277</small></button></td><td><button value="42" title="D4 (~294 Hz)">D4<small>~294</small></button></td><td class="halftone"><button value="43" title="D♯4 / E♭4 (~311 Hz)">D♯4<small>~311</small></button></td><td><button value="44" title="E4 (~330 Hz)">E4<small>~330</small></button></td><td><button value="45" title="F4 (~349 Hz)">F4<small>~349</small></button></td><td class="halftone"><button value="46" title="F♯4 / G♭4 (~370 Hz)">F♯4<small>~370</small></button></td><td><button value="47" title="G4 (~392 Hz)">G4<small>~392</small></button></td><td class="halftone"><button value="48" title="G♯4 / A♭4 (~415 Hz)">G♯4<small>~415</small></button></td><td><button value="49" title="A4 (440 Hz)">A4<small>440</small></button></td><td class="halftone"><button value="50" title="A♯4 / B♭4 (~466 Hz)">A♯4<small>~466</small></button></td><td><button value="51" title="B4 (~494 Hz)">B4<small>~494</small></button></td></tr><tr><td><button value="52" title="C5 (~523 Hz)" class="">C5<small>~523</small></button></td><td class="halftone"><button value="53" title="C♯5 / D♭5 (~554 Hz)">C♯5<small>~554</small></button></td><td><button value="54" title="D5 (~587 Hz)">D5<small>~587</small></button></td><td class="halftone"><button value="55" title="D♯5 / E♭5 (~622 Hz)">D♯5<small>~622</small></button></td><td><button value="56" title="E5 (~659 Hz)">E5<small>~659</small></button></td><td><button value="57" title="F5 (~698 Hz)">F5<small>~698</small></button></td><td class="halftone"><button value="58" title="F♯5 / G♭5 (~740 Hz)" class="">F♯5<small>~740</small></button></td><td><button value="59" title="G5 (~784 Hz)">G5<small>~784</small></button></td><td class="halftone"><button value="60" title="G♯5 / A♭5 (~831 Hz)">G♯5<small>~831</small></button></td><td><button value="61" title="A5 (880 Hz)">A5<small>880</small></button></td><td class="halftone"><button value="62" title="A♯5 / B♭5 (~932 Hz)">A♯5<small>~932</small></button></td><td><button value="63" title="B5 (~988 Hz)">B5<small>~988</small></button></td></tr><tr><td><button value="64" title="C6 Soprano C (~1047 Hz)">C6<small>~1047</small></button></td><td class="halftone"><button value="65" title="C♯6 / D♭6 (~1109 Hz)">C♯6<small>~1109</small></button></td><td><button value="66" title="D6 (~1175 Hz)">D6<small>~1175</small></button></td><td class="halftone"><button value="67" title="D♯6 / E♭6 (~1245 Hz)">D♯6<small>~1245</small></button></td><td><button value="68" title="E6 (~1319 Hz)">E6<small>~1319</small></button></td><td><button value="69" title="F6 (~1397 Hz)">F6<small>~1397</small></button></td><td class="halftone"><button value="70" title="F♯6 / G♭6 (~1480 Hz)">F♯6<small>~1480</small></button></td><td><button value="71" title="G6 (~1568 Hz)" class="">G6<small>~1568</small></button></td><td class="halftone"><button value="72" title="G♯6 / A♭6 (~1661 Hz)">G♯6<small>~1661</small></button></td><td><button value="73" title="A6 (1760 Hz)">A6<small>1760</small></button></td><td class="halftone"><button value="74" title="A♯6 / B♭6 (~1865 Hz)">A♯6<small>~1865</small></button></td><td><button value="75" title="B6 (~1976 Hz)">B6<small>~1976</small></button></td></tr><tr><td><button value="76" title="C7 Dbl high C (~2093 Hz)">C7<small>~2093</small></button></td><td class="halftone"><button value="77" title="C♯7 / D♭7 (~2217 Hz)">C♯7<small>~2217</small></button></td><td><button value="78" title="D7 (~2349 Hz)">D7<small>~2349</small></button></td><td class="halftone"><button value="79" title="D♯7 / E♭7 (~2489 Hz)">D♯7<small>~2489</small></button></td><td><button value="80" title="E7 (~2637 Hz)">E7<small>~2637</small></button></td><td><button value="81" title="F7 (~2794 Hz)">F7<small>~2794</small></button></td><td class="halftone"><button value="82" title="F♯7 / G♭7 (~2960 Hz)">F♯7<small>~2960</small></button></td><td><button value="83" title="G7 (~3136 Hz)">G7<small>~3136</small></button></td><td class="halftone"><button value="84" title="G♯7 / A♭7 (~3322 Hz)">G♯7<small>~3322</small></button></td><td><button value="85" title="A7 (3520 Hz)">A7<small>3520</small></button></td><td class="halftone"><button value="86" title="A♯7 / B♭7 (~3729 Hz)">A♯7<small>~3729</small></button></td><td><button value="87" title="B7 (~3951 Hz)">B7<small>~3951</small></button></td></tr><tr><td><button value="88" title="C8 (~4186 Hz)">C8<small>~4186</small></button></td><td class="halftone"><button value="89" title="C♯8 / D♭8 (~4435 Hz)">C♯8<small>~4435</small></button></td><td><button value="90" title="D8 (~4699 Hz)">D8<small>~4699</small></button></td><td class="halftone"><button value="91" title="D♯8 / E♭8 (~4978 Hz)">D♯8<small>~4978</small></button></td><td><button value="92" title="E8 (~5274 Hz)">E8<small>~5274</small></button></td><td><button value="93" title="F8 (~5588 Hz)">F8<small>~5588</small></button></td><td class="halftone"><button value="94" title="F♯8 / G♭8 (~5920 Hz)">F♯8<small>~5920</small></button></td><td><button value="95" title="G8 (~6272 Hz)">G8<small>~6272</small></button></td><td class="halftone"><button value="96" title="G♯8 / A♭8 (~6645 Hz)">G♯8<small>~6645</small></button></td><td><button value="97" title="A8 (7040 Hz)">A8<small>7040</small></button></td><td class="halftone"><button value="98" title="A♯8 / B♭8 (~7459 Hz)">A♯8<small>~7459</small></button></td><td><button value="99" title="B8 (~7902 Hz)">B8<small>~7902</small></button></td></tr></table></div></body></html>
